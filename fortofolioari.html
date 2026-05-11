@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portofolio Ari</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(to bottom, #0f3d0f, #1f7a1f);
+      color:white;
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+
+    .container{
+      width:90%;
+      max-width:800px;
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(10px);
+      border-radius:20px;
+      padding:40px;
+      text-align:center;
+      box-shadow:0 0 20px rgba(0,0,0,0.3);
+    }
+
+    .profile-img{
+      width:170px;
+      height:170px;
+      border-radius:50%;
+      border:5px solid white;
+      object-fit:cover;
+      margin-bottom:20px;
+    }
+
+    h1{
+      font-size:35px;
+      margin-bottom:10px;
+    }
+
+    .bio{
+      margin-top:25px;
+      text-align:left;
+      background: rgba(255,255,255,0.15);
+      padding:20px;
+      border-radius:15px;
+    }
+
+    .bio p{
+      margin:12px 0;
+      font-size:18px;
+    }
+
+    .footer{
+      margin-top:25px;
+      font-size:14px;
+      opacity:0.8;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      padding:12px 25px;
+      background:white;
+      color:green;
+      text-decoration:none;
+      border-radius:30px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#c8ffc8;
+      transform:scale(1.05);
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- FOTO PROFIL -->
+    <img src="ari.jpg" alt="Foto Profil" class="profile-img">
+
+    <h1>PORTOFOLIO</h1>
+
+    <div class="bio">
+      <p><b>Nama:</b> Muh. Abqari</p>
+      <p><b>Kelas:</b> 10 TKJ 2</p>
+      <p><b>Umur:</b> 15 Tahun</p>
+      <p><b>Sekolah:</b> SMK Negeri 10 Makassar</p>
+    </div>
+
+    <a href="#" class="btn">Hubungi Saya</a>
+
+    <div class="footer">
+      © 2026 Portofolio Ari
+    </div>
+
+  </div>
+
+</body>
+</html>
